@@ -3,6 +3,9 @@
 Version numbers: **1.0** is the first release. **1.1, 1.2, 1.3...** are fixes and small improvements.
 **2.0, 3.0...** are big changes.
 
+## 2.9
+- The minimap button is now **off by default**, for a cleaner minimap and compatibility with any UI. Everything is in `/zonky`. Turn the button on with `/zonky minimap` or in the options window. If you already had it on, it stays on.
+
 ## 2.8
 - Three optional extras, all **off** by default (the default is still: only quests whose objectives are on the map you stand on): **Keep quests ready to turn in**, **Keep the quest I am following**, **Include the parent map** (inside a cave or sub-map, also the zone's quests).
 - `/zonky zone` says when a quest stays because of one of these options.

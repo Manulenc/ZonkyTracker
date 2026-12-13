@@ -27,7 +27,7 @@ local lastRunMap       -- the map the last full clean was done on
 local settleUntil = 0  -- the light pass waits until the map data had time to load after a zone change
 local guardPending, guardWaiting = false, false
 -- Default = the simplest behaviour: keep the tracker clean. Every extra is off until you tick it.
-local DEFAULTS = { enabled = true, minimap = true, mmAngle = 215, keepReady = false, keepFocus = false, parentMap = false }
+local DEFAULTS = { enabled = true, minimap = false, mmAngle = 215, keepReady = false, keepFocus = false, parentMap = false }
 
 local M = C_QuestLog
 local MODERN = M and M.GetInfo and M.AddQuestWatch and M.RemoveQuestWatch and true or false

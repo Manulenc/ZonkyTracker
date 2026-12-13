@@ -2,6 +2,6 @@
 ## Title: ZonkyTracker
 ## Notes: Tracks only the quests whose objectives are on the map you are standing on. Light: it only runs when you change zone or when something adds a quest to the tracker. /zonky shows the commands.
 ## Author: Manuel
-## Version: 2.8
+## Version: 2.9
 ## SavedVariables: ZonkyTrackerDB
 ZonkyTracker.lua
